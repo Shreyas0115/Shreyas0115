@@ -14,7 +14,7 @@
 
 - 💬 Ask me about: **Python, basics of machine learning, data wrangling, and AI concepts**
 
-- ⚡ Fun fact: **I see data as stories waiting to be told!**
+- ⚡ Fun fact: **I see data as stories waiting to be told!**<br>
 
 
 # 💻 Tech Stack:
