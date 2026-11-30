@@ -2,7 +2,7 @@
 <h3 align="center">A B.Tech student specializing in AI & Data Science | Passionate about ML, Innovation, and Creative Problem Solving</h3><br>
 
 
-- 🎓 I'm currently pursuing **B.Tech in Information Science and Technology spl.(AI & Data Science**)
+- 🎓 I'm **B.Tech in Information Science and Technology spl.(AI & Data Science**) Graduate
 
 - 💡 I love exploring **Machine Learning, Data Science, and Artificial Intelligence**
 
